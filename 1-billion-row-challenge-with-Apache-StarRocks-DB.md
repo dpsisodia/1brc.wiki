@@ -25,6 +25,4 @@ Data Load time 900 secs.
 
 The query took 6secs!
 
-<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7149072270211125248" height="550" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
-
 Alert: the above is NOT a benchmark! The test is done with default installations of both databases and NO optimization. The blog only shows the technical viability of the solution.
