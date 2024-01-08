@@ -17,7 +17,7 @@ $ ./mvnw clean verify
 Create the measurements file with 1B rows (just once):
 
 $ ./create_measurements.sh 1000000000
-This will take a few minutes. Attention: the generated file has a size of appr
+This will take a few minutes. Attention: the generated file has a size of approx 13GB
 
 Once data is ready and placed under starrocks dir you can run 1bltest.sh and it take 10-15 mins time to run e2e which includes downloading binary, config 1 fe and 1 be, load data set and run sql.
 
